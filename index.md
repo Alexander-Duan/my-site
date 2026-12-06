@@ -6,6 +6,6 @@ I love:
 - pan grilled chicken
 - seasoned chicken
 
-![A delicious meal]()
+![A delicious meal](./images/chicken-rice.jpg)
 
-[Next page](./page2.md)
+[Themed version!](./page2.md)
