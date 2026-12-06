@@ -8,4 +8,4 @@ I love:
 
 ![A delicious meal]()
 
-[Next page](https://alexander-duan.github.io/my-site/page2)
+[Next page](./page2.md)
